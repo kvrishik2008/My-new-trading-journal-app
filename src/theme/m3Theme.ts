@@ -1,0 +1,275 @@
+import { ThemeMode, ThemePalette } from '../types';
+
+export interface PaletteColors {
+  primary: string;
+  onPrimary: string;
+  primaryContainer: string;
+  onPrimaryContainer: string;
+  secondary: string;
+  secondaryContainer: string;
+  onSecondaryContainer: string;
+  surface: string;
+  surfaceContainer: string;
+  surfaceContainerHigh: string;
+  onSurface: string;
+  onSurfaceVariant: string;
+  outline: string;
+  outlineVariant: string;
+  winGreen: string;
+  lossRed: string;
+  accent: string;
+}
+
+export const PALETTES: Record<ThemePalette, { name: string; light: PaletteColors; dark: PaletteColors }> = {
+  sand: {
+    name: 'Parchment & Warm Copper',
+    light: {
+      primary: '#7d5231',
+      onPrimary: '#ffffff',
+      primaryContainer: '#f0dfd2',
+      onPrimaryContainer: '#301400',
+      secondary: '#705b4b',
+      secondaryContainer: '#fbe2cf',
+      onSecondaryContainer: '#28180c',
+      surface: '#f8f4ee',
+      surfaceContainer: '#eae4d9',
+      surfaceContainerHigh: '#e0d9cc',
+      onSurface: '#1f1b16',
+      onSurfaceVariant: '#50453a',
+      outline: '#837468',
+      outlineVariant: '#d4c4b6',
+      winGreen: '#2e7d32',
+      lossRed: '#c62828',
+      accent: '#9d683a',
+    },
+    dark: {
+      primary: '#f1bb93',
+      onPrimary: '#482508',
+      primaryContainer: '#623b1c',
+      onPrimaryContainer: '#fbd0b3',
+      secondary: '#dcc1ad',
+      secondaryContainer: '#574335',
+      onSecondaryContainer: '#f9dcc8',
+      surface: '#17130e',
+      surfaceContainer: '#231e18',
+      surfaceContainerHigh: '#2d2821',
+      onSurface: '#ede0d4',
+      onSurfaceVariant: '#d4c4b6',
+      outline: '#9d8e81',
+      outlineVariant: '#50453a',
+      winGreen: '#66bb6a',
+      lossRed: '#ef5350',
+      accent: '#f1bb93',
+    }
+  },
+  emerald: {
+    name: 'Sage & Emerald',
+    light: {
+      primary: '#1f6a47',
+      onPrimary: '#ffffff',
+      primaryContainer: '#a6f2c5',
+      onPrimaryContainer: '#002111',
+      secondary: '#4d6353',
+      secondaryContainer: '#cfe8d4',
+      onSecondaryContainer: '#0b1f13',
+      surface: '#f4fbf5',
+      surfaceContainer: '#e1ede3',
+      surfaceContainerHigh: '#d2e2d5',
+      onSurface: '#161d18',
+      onSurfaceVariant: '#404942',
+      outline: '#717972',
+      outlineVariant: '#c0c9c1',
+      winGreen: '#1b5e20',
+      lossRed: '#b71c1c',
+      accent: '#2e7d32',
+    },
+    dark: {
+      primary: '#8bd5aa',
+      onPrimary: '#003820',
+      primaryContainer: '#005232',
+      onPrimaryContainer: '#a6f2c5',
+      secondary: '#b3ccb9',
+      secondaryContainer: '#364b3c',
+      onSecondaryContainer: '#cfe8d4',
+      surface: '#0f1511',
+      surfaceContainer: '#19211c',
+      surfaceContainerHigh: '#232c25',
+      onSurface: '#e0e4df',
+      onSurfaceVariant: '#c0c9c1',
+      outline: '#8a938b',
+      outlineVariant: '#404942',
+      winGreen: '#4caf50',
+      lossRed: '#f44336',
+      accent: '#8bd5aa',
+    }
+  },
+  amber: {
+    name: 'Obsidian & Gold',
+    light: {
+      primary: '#7a5900',
+      onPrimary: '#ffffff',
+      primaryContainer: '#ffdf98',
+      onPrimaryContainer: '#261a00',
+      secondary: '#6b5d3f',
+      secondaryContainer: '#f5e1bb',
+      onSecondaryContainer: '#241a04',
+      surface: '#fff8f0',
+      surfaceContainer: '#f3e8d7',
+      surfaceContainerHigh: '#e7dac6',
+      onSurface: '#1f1b13',
+      onSurfaceVariant: '#4f4534',
+      outline: '#817562',
+      outlineVariant: '#d3c4b0',
+      winGreen: '#2e7d32',
+      lossRed: '#c62828',
+      accent: '#9a7000',
+    },
+    dark: {
+      primary: '#fabd00',
+      onPrimary: '#402d00',
+      primaryContainer: '#5c4300',
+      onPrimaryContainer: '#ffdf98',
+      secondary: '#d8c5a0',
+      secondaryContainer: '#52452a',
+      onSecondaryContainer: '#f5e1bb',
+      surface: '#17130b',
+      surfaceContainer: '#241f15',
+      surfaceContainerHigh: '#2e291e',
+      onSurface: '#eae1d5',
+      onSurfaceVariant: '#d3c4b0',
+      outline: '#9b8f7a',
+      outlineVariant: '#4f4534',
+      winGreen: '#81c784',
+      lossRed: '#e57373',
+      accent: '#fabd00',
+    }
+  },
+  cobalt: {
+    name: 'Cobalt & Slate Blue',
+    light: {
+      primary: '#235da2',
+      onPrimary: '#ffffff',
+      primaryContainer: '#d5e3ff',
+      onPrimaryContainer: '#001b3c',
+      secondary: '#545f71',
+      secondaryContainer: '#d8e3f8',
+      onSecondaryContainer: '#111c2b',
+      surface: '#f8f9ff',
+      surfaceContainer: '#e7ebf6',
+      surfaceContainerHigh: '#dbe0ee',
+      onSurface: '#191c20',
+      onSurfaceVariant: '#43474e',
+      outline: '#74777f',
+      outlineVariant: '#c4c6cf',
+      winGreen: '#2e7d32',
+      lossRed: '#c62828',
+      accent: '#1976d2',
+    },
+    dark: {
+      primary: '#a7c8ff',
+      onPrimary: '#003061',
+      primaryContainer: '#004689',
+      onPrimaryContainer: '#d5e3ff',
+      secondary: '#bcc7db',
+      secondaryContainer: '#3c4758',
+      onSecondaryContainer: '#d8e3f8',
+      surface: '#111318',
+      surfaceContainer: '#1d2024',
+      surfaceContainerHigh: '#282a2f',
+      onSurface: '#e1e2e8',
+      onSurfaceVariant: '#c4c6cf',
+      outline: '#8e9099',
+      outlineVariant: '#43474e',
+      winGreen: '#66bb6a',
+      lossRed: '#ef5350',
+      accent: '#a7c8ff',
+    }
+  },
+  rose: {
+    name: 'Terracotta & Crimson',
+    light: {
+      primary: '#a03b3b',
+      onPrimary: '#ffffff',
+      primaryContainer: '#ffdad6',
+      onPrimaryContainer: '#410006',
+      secondary: '#775653',
+      secondaryContainer: '#ffdad7',
+      onSecondaryContainer: '#2c1513',
+      surface: '#fff8f7',
+      surfaceContainer: '#f8eae8',
+      surfaceContainerHigh: '#eedcda',
+      onSurface: '#231918',
+      onSurfaceVariant: '#534342',
+      outline: '#857371',
+      outlineVariant: '#d8c2bf',
+      winGreen: '#2e7d32',
+      lossRed: '#c62828',
+      accent: '#b71c1c',
+    },
+    dark: {
+      primary: '#ffb3ac',
+      onPrimary: '#601417',
+      primaryContainer: '#802728',
+      onPrimaryContainer: '#ffdad6',
+      secondary: '#e6bdba',
+      secondaryContainer: '#5d3f3c',
+      onSecondaryContainer: '#ffdad7',
+      surface: '#1a1111',
+      surfaceContainer: '#271d1c',
+      surfaceContainerHigh: '#322827',
+      onSurface: '#f1dfdd',
+      onSurfaceVariant: '#d8c2bf',
+      outline: '#a08c8a',
+      outlineVariant: '#534342',
+      winGreen: '#81c784',
+      lossRed: '#e57373',
+      accent: '#ffb3ac',
+    }
+  },
+  slate: {
+    name: 'Monochrome Steel',
+    light: {
+      primary: '#3d4852',
+      onPrimary: '#ffffff',
+      primaryContainer: '#e2e7ec',
+      onPrimaryContainer: '#131d25',
+      secondary: '#57606a',
+      secondaryContainer: '#dcdedf',
+      onSecondaryContainer: '#151c23',
+      surface: '#f9fafb',
+      surfaceContainer: '#eaeff3',
+      surfaceContainerHigh: '#e1e6eb',
+      onSurface: '#1a1c1e',
+      onSurfaceVariant: '#44474e',
+      outline: '#74777f',
+      outlineVariant: '#c4c6cf',
+      winGreen: '#2e7d32',
+      lossRed: '#c62828',
+      accent: '#455a64',
+    },
+    dark: {
+      primary: '#b0bec5',
+      onPrimary: '#1a2327',
+      primaryContainer: '#37474f',
+      onPrimaryContainer: '#eceff1',
+      secondary: '#b0bec5',
+      secondaryContainer: '#37474f',
+      onSecondaryContainer: '#eceff1',
+      surface: '#121417',
+      surfaceContainer: '#1e2124',
+      surfaceContainerHigh: '#292c30',
+      onSurface: '#e2e2e5',
+      onSurfaceVariant: '#c4c6cf',
+      outline: '#8e9099',
+      outlineVariant: '#44474e',
+      winGreen: '#66bb6a',
+      lossRed: '#ef5350',
+      accent: '#b0bec5',
+    }
+  }
+};
+
+export function getColors(palette: ThemePalette, mode: ThemeMode): PaletteColors {
+  const p = PALETTES[palette] || PALETTES.sand;
+  return mode === 'dark' ? p.dark : p.light;
+}

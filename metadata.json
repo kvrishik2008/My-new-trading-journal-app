@@ -1,0 +1,6 @@
+{
+  "name": "Trading Journal",
+  "description": "Material Design 3 trading journal with performance analytics, chronological activity feed, trade psychology tracking, 15-day trash bin retention, custom color palettes, and cloud storage sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
